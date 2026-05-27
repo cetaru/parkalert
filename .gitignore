@@ -1,0 +1,16 @@
+# App
+app/node_modules/
+app/.nuxt/
+app/.output/
+app/dist/
+app/.env
+
+# Android build artifacts
+app/android/app/build/
+app/android/.gradle/
+app/android/build/
+app/android/local.properties
+
+# PocketBase
+pocketbase/pb_data/
+pocketbase/pocketbase
